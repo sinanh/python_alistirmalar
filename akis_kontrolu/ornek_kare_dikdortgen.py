@@ -14,7 +14,9 @@ else:
     kenarlar.sort()
     a, b, c, d = kenarlar
 
-    if sekil == "2":
+    if a <= 0:
+        print("Kenar uzunlukları pozitif olmalıdır.")
+    elif sekil == "2":
         if a == b == c == d:
             print("Bu bir karedir.")
         else:
